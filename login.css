@@ -1,0 +1,121 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    height: 100vh;
+    background: linear-gradient(120deg, #1d2b64, #f8cdda);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .auth-wrapper {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+  }
+  
+  .toggle-box {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+  }
+  
+  .toggle-box button {
+    flex: 1;
+    padding: 10px;
+    font-weight: bold;
+    border: none;
+    background: #eee;
+    color: #333;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .toggle-box button.active {
+    background: #1d2b64;
+    color: #fff;
+    border-radius: 8px;
+  }
+  
+  .form-box {
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    transform: translateX(100%);
+    transition: all 0.5s ease;
+    pointer-events: none;
+  }
+  
+  .form-box.active {
+    opacity: 1;
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+  
+  .form-box h2 {
+    margin-bottom: 1.2rem;
+    text-align: center;
+    color: #1d2b64;
+  }
+  
+  .input-group {
+    position: relative;
+    margin-bottom: 1.4rem;
+  }
+  
+  .input-group input {
+    width: 100%;
+    padding: 12px 10px;
+    border: none;
+    border-bottom: 2px solid #aaa;
+    background: transparent;
+    font-size: 16px;
+    outline: none;
+  }
+  
+  .input-group label {
+    position: absolute;
+    top: 12px;
+    left: 10px;
+    color: #aaa;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s;
+  }
+  
+  .input-group input:focus ~ label,
+  .input-group input:valid ~ label {
+    top: -12px;
+    font-size: 12px;
+    color: #1d2b64;
+  }
+  
+  .submit-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #1d2b64;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .submit-btn:hover {
+    background: #16204c;
+  }
+  

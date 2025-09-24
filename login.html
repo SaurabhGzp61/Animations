@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Animated Login/Register</title>
+  <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+
+  <div class="auth-wrapper">
+    <div class="toggle-box">
+      <button id="login-toggle" class="active">Login</button>
+      <button id="register-toggle">Register</button>
+    </div>
+
+    <form class="form-box active" id="login-form">
+      <h2>Welcome Back</h2>
+      <div class="input-group">
+        <input type="text" required />
+        <label>Username</label>
+      </div>
+      <div class="input-group">
+        <input type="password" required />
+        <label>Password</label>
+      </div>
+      <button type="submit" class="submit-btn">Login</button>
+    </form>
+
+    <form class="form-box" id="register-form">
+      <h2>Create Account</h2>
+      <div class="input-group">
+        <input type="text" required />
+        <label>Full Name</label>
+      </div>
+      <div class="input-group">
+        <input type="email" required />
+        <label>Email</label>
+      </div>
+      <div class="input-group">
+        <input type="text" required />
+        <label>Username</label>
+      </div>
+      <div class="input-group">
+        <input type="password" required />
+        <label>Password</label>
+      </div>
+      <button type="submit" class="submit-btn">Register</button>
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
